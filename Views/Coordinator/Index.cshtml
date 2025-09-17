@@ -1,0 +1,32 @@
+@model IEnumerable<ClaimSystem.Models.Claim>
+@{
+    Layout = "_Layout";
+}
+<h2>Current Claims</h2>
+<table>
+    <thead>
+        <tr><th>Lecturer</th><th>Month</th><th>Year</th><th>Hours</th><th>Rate</th><th>Action</th></tr>
+    </thead>
+    <tbody>
+        @foreach(var c in Model)
+        {
+            <tr>
+                <td>@c.LecturerName</td>
+                <td>@c.Month</td>
+                <td>@c.Year</td>
+                <td>@c.HoursWorked</td>
+                <td>@c.HourlyRate</td>
+                <td>
+                    <form method="post" action="/Coordinator/Validate" style="display:inline">
+                        <input type="hidden" name="id" value="@c.Id" />
+                        <button type="submit">Validate</button>
+                    </form>
+                    <form method="post" action="/Coordinator/Invalidate" style="display:inline">
+                        <input type="hidden" name="id" value="@c.Id" />
+                        <button type="submit">Invalidate</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

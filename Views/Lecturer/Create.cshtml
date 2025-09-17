@@ -1,0 +1,15 @@
+@{
+    Layout = "_Layout";
+}
+<h2>Create Claim</h2>
+<form method="post" action="/Lecturer/Create">
+    <label>Month</label>
+    <input name="Month" />
+    <label>Year</label>
+    <input name="Year" type="number" />
+    <label>Hours Worked</label>
+    <input name="HoursWorked" type="number" step="0.01" />
+    <label>Hourly Rate</label>
+    <input name="HourlyRate" type="number" step="0.01" />
+    <button type="submit">Submit</button>
+</form>

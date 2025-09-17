@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/ClaimSystem/css/site.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4VXHEsw9Mcefif8gOzNUfMB\u002BI1eLBqafCT8eoXy3oTg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"819"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00224VXHEsw9Mcefif8gOzNUfMB\u002BI1eLBqafCT8eoXy3oTg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 17 Sep 2025 19:48:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ClaimSystem/css/site.zz9eshs180.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"zz9eshs180"},{"Name":"integrity","Value":"sha256-4VXHEsw9Mcefif8gOzNUfMB\u002BI1eLBqafCT8eoXy3oTg="},{"Name":"label","Value":"_content/ClaimSystem/css/site.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"819"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00224VXHEsw9Mcefif8gOzNUfMB\u002BI1eLBqafCT8eoXy3oTg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 17 Sep 2025 19:48:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>ClaimSystem</title>
+    <link rel="stylesheet" href="/css/site.css" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Claim System</h1>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    @if(string.IsNullOrEmpty(ViewBag.SelectedRole as string))
+                    {
+                        <li><a href="/Lecturer">Lecturer</a></li>
+                        <li><a href="/Coordinator">Coordinator</a></li>
+                        <li><a href="/Manager">Manager</a></li>
+                    }
+                    else
+                    {
+                        <li><a href="/@ViewBag.SelectedRole">@ViewBag.SelectedRole</a></li>
+                    }
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        @RenderBody()
+    </main>
+</body>
+</html>

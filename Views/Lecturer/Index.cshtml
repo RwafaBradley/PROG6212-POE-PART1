@@ -1,0 +1,23 @@
+@model IEnumerable<ClaimSystem.Models.Claim>
+@{
+    Layout = "_Layout";
+}
+<h2>Your Claims</h2>
+<a class="btn" href="/Lecturer/Create">Create Claim</a>
+<table>
+    <thead>
+        <tr><th>Month</th><th>Year</th><th>Hours</th><th>Rate</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+        @foreach(var c in Model)
+        {
+            <tr>
+                <td>@c.Month</td>
+                <td>@c.Year</td>
+                <td>@c.HoursWorked</td>
+                <td>@c.HourlyRate</td>
+                <td>@c.Status</td>
+            </tr>
+        }
+    </tbody>
+</table>

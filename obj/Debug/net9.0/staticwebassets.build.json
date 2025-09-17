@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "Hash": "9Vme6hf/z8Rtrtpdt5GngaXdBBqk/XvoiLE82ZLMQcI=",
+  "Source": "ClaimSystem",
+  "BasePath": "_content/ClaimSystem",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ClaimSystem\\wwwroot",
+      "Source": "ClaimSystem",
+      "ContentRoot": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\wwwroot\\",
+      "BasePath": "_content/ClaimSystem",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\obj\\Debug\\net9.0\\compressed\\kdmopl912o-zz9eshs180.gz",
+      "SourceId": "ClaimSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/ClaimSystem",
+      "RelativePath": "css/site#[.{fingerprint=zz9eshs180}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\wwwroot\\css\\site.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "gwsocb9rjp",
+      "Integrity": "sG+2cRPYxmGaxVY7+NUT68ENeaaqFCYrcnKLSFuyPXI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\wwwroot\\css\\site.css",
+      "SourceId": "ClaimSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\wwwroot\\",
+      "BasePath": "_content/ClaimSystem",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zz9eshs180",
+      "Integrity": "4VXHEsw9Mcefif8gOzNUfMB+I1eLBqafCT8eoXy3oTg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\obj\\Debug\\net9.0\\compressed\\kdmopl912o-zz9eshs180.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002695417790"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "370"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sG+2cRPYxmGaxVY7+NUT68ENeaaqFCYrcnKLSFuyPXI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 19:48:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"4VXHEsw9Mcefif8gOzNUfMB+I1eLBqafCT8eoXy3oTg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4VXHEsw9Mcefif8gOzNUfMB+I1eLBqafCT8eoXy3oTg="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4VXHEsw9Mcefif8gOzNUfMB+I1eLBqafCT8eoXy3oTg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 19:48:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4VXHEsw9Mcefif8gOzNUfMB+I1eLBqafCT8eoXy3oTg="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\obj\\Debug\\net9.0\\compressed\\kdmopl912o-zz9eshs180.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sG+2cRPYxmGaxVY7+NUT68ENeaaqFCYrcnKLSFuyPXI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 19:48:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sG+2cRPYxmGaxVY7+NUT68ENeaaqFCYrcnKLSFuyPXI="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zz9eshs180.css",
+      "AssetFile": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\obj\\Debug\\net9.0\\compressed\\kdmopl912o-zz9eshs180.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002695417790"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "370"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sG+2cRPYxmGaxVY7+NUT68ENeaaqFCYrcnKLSFuyPXI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 19:48:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"4VXHEsw9Mcefif8gOzNUfMB+I1eLBqafCT8eoXy3oTg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zz9eshs180"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4VXHEsw9Mcefif8gOzNUfMB+I1eLBqafCT8eoXy3oTg="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zz9eshs180.css",
+      "AssetFile": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "819"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4VXHEsw9Mcefif8gOzNUfMB+I1eLBqafCT8eoXy3oTg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 19:48:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zz9eshs180"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4VXHEsw9Mcefif8gOzNUfMB+I1eLBqafCT8eoXy3oTg="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zz9eshs180.css.gz",
+      "AssetFile": "C:\\Users\\USER-PC\\Downloads\\ClaimSystem_net9\\obj\\Debug\\net9.0\\compressed\\kdmopl912o-zz9eshs180.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sG+2cRPYxmGaxVY7+NUT68ENeaaqFCYrcnKLSFuyPXI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 17 Sep 2025 19:48:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zz9eshs180"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sG+2cRPYxmGaxVY7+NUT68ENeaaqFCYrcnKLSFuyPXI="
+        }
+      ]
+    }
+  ]
+}
